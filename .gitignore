@@ -1,0 +1,5 @@
+src/secret.h
+*.exe
+*.o
+*.editor-backup-*
+*.editor-tmp
